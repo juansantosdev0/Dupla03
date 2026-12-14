@@ -8,7 +8,6 @@ def atualizar_data():
     return {'anoAtual': datetime.now().year}
 
 
-
 @app.route("/")
 def home():
     return render_template('home.html')
